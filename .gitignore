@@ -1,0 +1,42 @@
+# Configuration files with sensitive data
+config.php
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Uploads (if contains user data)
+# Uncomment if uploads should not be tracked
+# uploads/
+
+# Cache files
+cache/
+*.cache
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
